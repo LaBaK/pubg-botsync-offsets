@@ -257,3 +257,4 @@ bIsDBNO_CP=0x8F2
 bIsReloading_CP=0x765
 bIsScoping_CP=0x865
 bShowMouseCursor=0x660
+AttachedStaticComponentMap=0x10F0
