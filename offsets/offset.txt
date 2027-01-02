@@ -171,6 +171,7 @@ ObjID=0x8
 Offsets=0x0
 PartnerLevel=0x718
 PhysxSDK=0x15949508
+Ping=0x464
 PlayerArray=0x420
 PlayerCameraManager=0x4D8
 PlayerController=0x30
